@@ -60,13 +60,13 @@ task; do not mark a task complete while tests fail.
     ids, valid statuses, and view-projection equality with the store.
   - _Requirements: 6.2, 10.2_
 
-- [ ] 10. Design pass + responsive check
+- [x] 10. Design pass + responsive check
   - Apply the stitched-monster design system end-to-end (dashed stitch
     borders, bolts, graveyard palette), verify phone-width layout (no page
     horizontal overflow), verify `<noscript>` message.
   - _Requirements: 9.1, 9.2, 9.3_
 
-- [ ] 11. End-to-end verification
+- [x] 11. End-to-end verification
   - Serve the app, run the manual checklist from design.md (create in Sheet
     → visible on Board and Calendar; drag on Board; drag on Calendar; reload
     persists), fix any issues found, and confirm `npm test` passes 100%.
